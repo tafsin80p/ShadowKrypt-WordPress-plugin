@@ -1932,8 +1932,13 @@ class ShadowKrypt_Speed_Optimisation {
         }
 
         $key = isset( $config['pagespeed_api_key'] ) ? trim( (string) $config['pagespeed_api_key'] ) : '';
+        if ( '' !== $key ) {
+            return apply_filters( 'scwp_psi_api_key', $key );
+        }
 
-        return apply_filters( 'scwp_psi_api_key', $key );
+        require_once SCWP_PLUGIN_DIR . 'includes/scwp-psi-key.php';
+
+        return apply_filters( 'scwp_psi_api_key', scwp_get_builtin_psi_api_key() );
     }
 
     private function parse_psi_response( $data, $strategy ) {

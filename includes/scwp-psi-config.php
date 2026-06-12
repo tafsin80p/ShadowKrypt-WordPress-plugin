@@ -1,9 +1,9 @@
 <?php
 /**
- * ShadowKrypt PageSpeed Insights — backend-only API config.
- * Not exposed in the WordPress admin UI.
+ * ShadowKrypt PageSpeed Insights — optional override.
+ * Leave empty to use the built-in key (works automatically on activation).
  *
- * Paste your Google PageSpeed Insights API key below, or define in wp-config.php:
+ * To use your own key instead, set pagespeed_api_key below or in wp-config.php:
  * define( 'SCWP_PSI_API_KEY', 'your-api-key-here' );
  */
 if ( ! defined( 'ABSPATH' ) ) {
